@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriConecta 🌾 – Do campo direto para sua mesa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --verde: #2b7a0b;
+      --laranja: #f4a261;
+      --branco: #ffffff;
+      --cinza: #2d2d2d;
+      --fundo: #f9f9f9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--cinza);
+      background-color: var(--fundo);
+      line-height: 1.7;
+    }
+
+    /* 🌿 Navbar */
+    header {
+      background: var(--branco);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: var(--verde);
+    }
+
+    .menu a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: var(--cinza);
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      color: var(--verde);
+    }
+
+    /* 🌾 Hero Section */
+    .hero {
+      background: 
+        linear-gradient(rgba(43,122,11,0.55), rgba(43,122,11,0.55)),
+        url('https://images.unsplash.com/photo-1500937386664-56d1dfef875a?auto=format&fit=crop&w=1800&q=80');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      color: white;
+      text-align: center;
+      padding: 160px 20px 120px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.4);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 25px;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      border-radius: 8px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 8px;
+      transition: 0.3s;
+    }
+
+    .btn-verde { background: var(--verde); }
+    .btn-laranja { background: var(--laranja); }
+    .btn:hover { transform: scale(1.05); opacity: 0.9; }
+
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      color: var(--verde);
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p, li {
+      font-size: 18px;
+    }
+
+    ol {
+      max-width: 700px;
+      margin: 30px auto;
+      text-align: left;
+    }
+
+    /* Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 320px;
+      border: none;
+      border-radius: 12px;
+      margin-top: 25px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--verde);
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+      margin-top: 50px;
+    }
+
+    footer a {
+      color: var(--laranja);
+      text-decoration: none;
+    }
+
+    .socials {
+      margin-top: 10px;
+    }
+
+    .socials a {
+      margin: 0 10px;
+      font-size: 20px;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: var(--laranja);
+    }
+
+    /* Responsividade */
+    @media (max-width: 700px) {
+      .hero h1 { font-size: 2.2rem; }
+      .menu { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <div class="logo">🌾 AgriConecta</div>
+      <div class="menu">
+        <a href="#como">Como funciona</a>
+        <a href="#porquenos">Por que escolher</a>
+        <a href="#cadastro">Cadastre-se</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Conectando o campo à cidade 🌱</h1>
+    <p>Produtos locais, frescos e sustentáveis diretamente de pequenos produtores de Jequié e região.</p>
+    <a href="#cadastro" class="btn btn-verde">🚜 Sou produtor</a>
+    <a href="#cadastro" class="btn btn-laranja">🍎 Quero comprar</a>
+  </section>
+
+  <!-- Como funciona -->
+  <section id="como">
+    <div class="container">
+      <h2>💡 Como funciona</h2>
+      <ol>
+        <li><b>O produtor cadastra seus produtos</b> – lista o que tem disponível pelo site ou WhatsApp.</li>
+        <li><b>O consumidor faz o pedido online</b> – escolhe produtos, combina entrega e paga por Pix.</li>
+        <li><b>A AgriConecta organiza a entrega</b> – retirada em ponto central ou delivery com parceiros locais.</li>
+      </ol>
+      <p><b>Simples. Justo. Sustentável. 🌱</b></p>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section id="porquenos" style="background: #f4f9f4;">
+    <div class="container">
+      <h2>🔑 Por que escolher a AgriConecta</h2>
+      <div class="grid">
+        <div class="card">🌿 Apoie <b>produtores da sua região</b></div>
+        <div class="card">🍅 <b>Produtos frescos e saudáveis</b> direto do campo</div>
+        <div class="card">💰 <b>Preços justos</b> para quem produz e consome</div>
+        <div class="card">🌎 <b>Menos desperdício</b>, mais sustentabilidade</div>
+        <div class="card">🤝 <b>Fortaleça a economia local</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cadastre-se -->
+  <section id="cadastro">
+    <div class="container">
+      <h2>📦 Cadastre-se agora</h2>
+      <p>Escolha sua opção e participe da rede AgriConecta:</p>
+      <a href="https://forms.google.com/produtor" target="_blank" class="btn btn-laranja">🚜 Sou produtor</a>
+      <a href="https://forms.google.com/consumidor" target="_blank" class="btn btn-verde">🛒 Sou consumidor</a>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" style="background: #f4f9f4;">
+    <div class="container">
+      <h2>📍 Onde estamos</h2>
+      <p style="font-size: 18px;">
+        📦 <b>Ponto de coleta:</b> Praça da Bandeira, Jequié – todo sábado, das 8h às 12h.<br><br>
+        📱 <b>Contato:</b> (73) 9xxxx-xxxx | agriconecta@gmail.com<br><br>
+        📸 <b>Instagram:</b> <a href="https://instagram.com/agriconecta.jequie" target="_blank">@agriconecta.jequie</a><br><br>
+        💬 <b>WhatsApp:</b> <a href="https://wa.me/5573XXXXXXXX" target="_blank">Clique para conversar</a>
+      </p>
+      <iframe src="https://www.google.com/maps?q=Praça+da+Bandeira,+Jequié,+Bahia&output=embed" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AgriConecta – Conectando o campo à cidade 🌿<br>Feito com 💚 em Jequié-BA</p>
+    <div class="socials">
+      <a href="https://instagram.com/agriconecta.jequie" target="_blank">📸</a>
+      <a href="https://wa.me/5573XXXXXXXX" target="_blank">💬</a>
+      <a href="mailto:agriconecta@gmail.com">📧</a>
+    </div>
+  </footer>
+
+</body>
+</html>
